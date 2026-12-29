@@ -5,7 +5,7 @@
 🎓 *Projet réalisé dans le cadre du module **Stockage des Données dans le Cloud** (Filière Big Data, Cloud & Computing — Dakar Institute of Technology)*  
 👥 *Équipe projet : **Oumar Keïta** (Lead Administrator & IAM Lead), **Desmond Batchi**, **Delmich Empoma**, **John Mvoumbi** & **Roukyat Diaby***
 
-👉 **[📄 Consulter le rapport complet d'architecture (PDF)](./Rapport_Architecture_Cloud_AWS_JobTrack.pdf)**
+👉 **[📄 Consulter le rapport complet d'architecture (PDF)](https://github.com/Ramuo224/Architecture-Cloud-AWS-JobTrack/blob/main/Rapport_cloud_jobTrack_Senegal.pdf)**
 
 ---
 
